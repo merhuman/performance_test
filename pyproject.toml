@@ -1,0 +1,15 @@
+[project]
+name = "standalone_perf_test"
+version = "0.1.0"
+description = "Default template for PDM package"
+authors = [
+    {name = "RickyNg", email = "thach.nguyen@devsamurai.com"},
+]
+dependencies = ["locust>=2.43.4"]
+requires-python = "==3.14.*"
+readme = "README.md"
+license = {text = "MIT"}
+
+
+[tool.pdm]
+distribution = false
